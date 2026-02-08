@@ -1,0 +1,642 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Nunito&family=Nunito+Sans&family=Open+Sans:wght@800&family=Poppins:wght@400;700&family=Ubuntu:wght@700&display=swap');
+
+html{
+    box-sizing: border-box;
+    margin: 0 auto;
+    background-color: #f5f4f4;
+}
+*,
+*::after,
+*::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{ 
+    height: 100%;
+}
+
+body {
+    margin-left: 100px;
+    margin-right: 124px;
+}
+
+a {
+    text-decoration: none;
+}
+  
+  a:hover {
+    color: #7a7c80;
+
+} 
+
+/* -----------------------header----------------------- */ 
+
+.header {
+    margin-top: 72px;
+}
+
+nav {
+    display: flex;
+}
+  
+.nav__link {
+    margin-right: 106px;
+    color: #282A30;
+    font-family: 'Nunito Sans';
+    font-weight: 400;
+    font-size: 19px;
+    line-height: 23px;
+}
+
+.nav__link:last-child {
+    margin-right: 193px;
+}
+
+.nav__link:first-child {
+    margin-left: 145px;
+}
+
+.header__icon-shop {
+    margin-right: 85px;
+}
+
+.header__icon {
+    display: flex;
+    align-items: center;
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo-text {
+    font-family: 'Tahoma';
+    font-weight: 900;
+    font-style: black;
+    font-size: 40px;
+    line-height: 48px;
+
+}
+
+/* -----------------------title----------------------- */ 
+
+.intro {
+    height: 767px;
+}
+
+.intro__red-block{
+    height: 264px;
+    width: 35px;
+    background-color: #F7515C;
+    margin-left: -100px;
+    margin-top: 113px;
+}
+
+.intro__red-btn {
+    width: 207px;
+    height: 78px;
+    background-color: #F7515C;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 0;
+    margin-left: 65px;
+    margin-top: 47px;
+}
+
+.intro__red-btn:hover {
+    background-color: #f3737c;
+}
+
+.intro__red-text{
+    color: #FFFFFF;
+    font-family: 'Montserrat';
+    font-size: 22px;
+    line-height: 27px;
+    text-align: center;
+}
+
+.intro__blocks {
+    display: flex;
+    justify-content: space-between;
+}
+
+.intro__text {
+    color: rgba(247, 81, 92, 1);
+    font-family: 'Poppins';
+    font-size: 20px;
+    font-style: Bold;
+    margin-top: 211px;
+    margin-left: 65px;
+}
+
+.intro__text-two {
+    color: rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-size: 55px;
+    font-style: bold;
+    line-height: 67px;
+    margin-top: 62px;
+    margin-left: 65px;
+}
+
+.intro__white-ellipse {
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 1);
+}
+
+.intro__btn-delta {
+    padding-top: 21px;
+    padding-left: 23px;
+}
+
+.intro__video-txt {
+    color: rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 22px;
+    line-height: 27px;
+    margin-left: 24px;
+}
+
+.intro__btn-player {
+    display: flex;
+    align-items: center;
+    margin-left: 67px;
+}
+
+.intro__ellipse-img {
+    margin-left: -100px;
+    position: absolute;
+    z-index: -1;
+}
+
+
+.intro__btn-play {
+    display: flex;
+}
+
+.intro__blocks-content {
+    display: flex;
+    align-items: baseline
+}
+
+.text__blocks {
+    display: flex;
+}
+
+.intro__content {
+    display: flex;
+}
+
+/* -----------------------about----------------------- */ 
+
+.about{
+    height: 810px;
+    margin-top: 250px;
+    display: flex;
+    justify-content: space-between;
+}
+
+
+.about__block-two {
+    background-color: rgba(40, 42, 48, 1);
+    width: 205px;
+    height: 180px;
+    margin-left: -52px;
+    margin-top: 521px;
+    position: relative;
+}
+
+.about__image{
+    position: absolute;
+    z-index:  1;
+}
+
+.about__block-one {
+    background-color: rgba(40, 42, 48, 1);
+    width: 440px;
+    height: 305px;
+    margin-left: 92px;
+    margin-top: 332px;
+    position: absolute;
+    z-index: -1;
+}
+
+.about__blocks {
+    margin-left: 79px;
+}
+
+.about__red-btn {
+    height: 78px;
+    width: 230px;
+    background-color: rgba(247, 81, 92, 1);
+    border: 0;
+    margin-top: 48px;
+}
+
+.about__red-btn:hover {
+    background-color: #f3737c;
+}
+
+.about__red-text {
+    color: rgba(255, 255, 255, 1);
+    font-family: 'Montserrat';
+    font-size: 22px;
+    line-height: 27px;
+    font-style: bold;
+}
+
+.about__main-text {
+    color: rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 60px;
+    line-height: 73px;
+}
+
+.about__second-main {
+    color: white;
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 100px;
+    line-height: 122px;
+    border: 2px #282A30;
+    margin-top: 0px;
+    text-shadow: 
+    black 1px 1px 0, 
+    black -1px -1px 0, 
+    black -1px 1px 0, 
+    black 1px -1px 0;
+}
+
+.about__second-text {
+    font-family: 'Nunito';
+    font-size: 22px;
+    line-height: 50px;
+    color: rgba(40, 42, 48, 0.5);
+    margin-top: 55px;
+}
+
+.about__first-block {
+    display: flex;
+}
+
+/* -----------------------value----------------------- */
+
+.value {
+    height: 1026px;
+    margin-top: 206px;
+}
+
+.value__main-text {
+    color: rgba(0, 0, 0, 1);
+    font-family: 'Montserrat';
+    font-size: 40px;
+    line-height: 49px;
+}
+
+.value__second-text {
+    color: white;
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 100px;
+    line-height: 122px;
+    text-shadow: 
+    black 1px 1px 0, 
+    black -1px -1px 0, 
+    black -1px 1px 0, 
+    black 1px -1px 0;
+}
+
+.value__img {
+    text-align: center;
+    margin-top: 87px;
+    position: relative;
+    z-index: -1;
+}
+
+.value__block1 {
+    width: 449px;
+    height: 199px;
+    background-color: rgba(255, 255, 255, 1);
+    position: absolute;
+    z-index: 1;
+    margin-top: 90px;
+    display: flex;
+    margin-left: 210px;
+}
+
+.value__block2 {
+    width: 449px;
+    height: 199px;
+    background-color: rgba(255, 255, 255, 1);
+    position: absolute;
+    z-index: 1;
+    margin-top: -51px;
+    display: flex; 
+    margin-left: 850px;
+}
+
+.value__block3 {
+    width: 449px;
+    height: 199px;
+    background-color: rgba(255, 255, 255, 1);
+    position: absolute;
+    z-index: 1;
+    margin-top: 462px;
+    display: flex;
+    margin-left: 1000px;
+}
+
+.block__number1 {
+    margin-top: 44px;
+    margin-left: 44px;
+    width: 51px;
+    height: 51px;
+    border-radius: 50%;
+    background-color: rgba(250, 105, 115, 0.05);
+}
+
+.block__text1 {
+    color: rgba(247, 81, 92, 1);
+    font-family: 'Ubuntu';
+    font-style: bold;
+    font-size: 20px;
+    line-height: 23px;
+    margin-top: 14px;
+    margin-left: 20px;
+}
+
+.block__number2 {
+    margin-top: 44px;
+    margin-left: 44px;
+    width: 51px;
+    height: 51px;
+    border-radius: 50%;
+    background-color: rgba(250, 105, 115, 0.05);
+}
+
+.block__text2 {
+    color: rgba(247, 81, 92, 1);
+    font-family: 'Ubuntu';
+    font-style: bold;
+    font-size: 20px;
+    line-height: 23px;
+    margin-top: 14px;
+    margin-left: 20px;
+}
+
+.block__number3 {
+    margin-top: 44px;
+    margin-left: 44px;
+    width: 51px;
+    height: 51px;
+    border-radius: 50%;
+    background-color: rgba(250, 105, 115, 0.05);
+}
+
+.block__text3 {
+    color: rgba(247, 81, 92, 1);
+    font-family: 'Ubuntu';
+    font-style: bold;
+    font-size: 20px;
+    line-height: 23px;
+    margin-top: 14px;
+    margin-left: 20px;
+}
+
+.text__main-txt {
+    color: rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 20px;
+    line-height: 24px;
+}
+
+.text__second-text {
+    color: rgba(40, 42, 48, 0.4);
+    font-family: 'Nunito';
+    font-size: 14px;
+    line-height: 19px;
+    margin-top: 13px;
+}
+
+.block__text {
+    margin-top: 58px;
+    margin-left: 22px;
+}
+
+/* -----------------------product----------------------- */
+
+.product {
+    height: 642px;
+    margin-top: 170px;
+}
+
+.product__main-text {
+    color: rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 49px;
+    line-height: 49px;
+
+}
+
+.product__second-text {
+    color: white;
+    border: 2px rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 100px;
+    line-height: 122px;
+    text-shadow: 
+    black 1px 1px 0, 
+    black -1px -1px 0, 
+    black -1px 1px 0, 
+    black 1px -1px 0;
+}
+
+.products__btns {
+    margin-top: 98px;
+}
+
+.product__btn-left {
+    width: 48px;
+    height: 48px;
+    background-color: white;
+    border-radius: 8px ;
+    border-color: rgba(40, 42, 48, 1);
+}
+
+.product__btn-left:hover {
+    background-color: #b2b5b9;
+}
+
+.product__btn-right {
+    width: 48px;
+    height: 48px;
+    background-color: white;
+    border-radius: 8px ;
+    border-color: rgba(40, 42, 48, 1);
+    margin-left: 47px;
+}
+
+.product__btn-right:hover {
+    background-color: #b2b5b9;
+}
+
+.poduct__text__btns {
+    display: flex;
+    justify-content: space-between
+}
+
+.products__header {
+    color: rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-size: 22px;
+    font-style: 27px;
+    line-height: 27px;
+    margin-top: 44px;
+}
+
+.products__price {
+    color: rgba(40, 42, 48, 0.3);
+    font-family: 'Montserrat';
+    font-size: 22px;
+    line-height: 27px;
+    font-weight: 400;
+    margin-top: 17px;
+}
+
+.products__pannel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    align-items: center;
+    margin-right: 36px;
+    margin: 0 auto;
+}
+
+.products__pannel:last-child {
+    margin-right: 0px;
+}
+
+.product__goods {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* -----------------------try----------------------- */ 
+
+.try__blocks {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 278px;
+}
+
+.try__main-text {
+    color: white;
+    border-color: rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 100px;
+    line-height: 122px;
+    text-shadow: 
+    black 1px 1px 0, 
+    black -1px -1px 0, 
+    black -1px 1px 0, 
+    black 1px -1px 0;
+}
+
+.try__second-text {
+    color: rgba(40, 42, 48, 1);
+    font-family: 'Montserrat';
+    font-style: bold;
+    font-size: 100px;
+    line-height: 122px;
+}
+
+.try__btn {
+    width: 140px;
+    height: 90px;
+    background-color: rgba(247, 81, 92, 1);
+    border: 0;
+    margin-top: 64px;
+}
+
+.try__btn:hover {
+    background-color: #f3737c;
+}
+
+.try__btn-text {
+    color: rgba(255, 237, 237, 1);
+    font-family: 'Montserrat';
+    font-size: 26px;
+    line-height: 32px;
+}
+
+/* -----------------------footer----------------------- */ 
+
+.footer__frntr-h {
+    color: rgba(40, 42, 48, 1);
+    font-size: 26px;
+    line-height: 31px;
+    line-height: 120%;
+    padding-bottom: 51px;
+    font-family: 'Tahoma';
+    font-weight: 600;
+}
+
+.footer_fntr-h1 {
+    color: rgba(40, 42, 48, 1);
+    font-size: 26px;
+    line-height: 31px;
+    line-height: 120%;
+    padding-bottom: 34px;
+    font-family: 'Tahoma';
+    font-weight: 600;
+}
+
+.footer__frntr-items {
+    color: rgba(40, 42, 48, 0.8);
+    font-size: 18px;
+    line-height: 22px;
+    line-height: 120%;
+    font-family: 'Montserrat';
+    padding-top: 27px;
+}
+
+.footer__frntr {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+}
+
+.footer {
+    margin-bottom: 73px;
+}
+
+.outline {
+    background-color: black;
+    height: 3px;
+    width: 100%;
+    margin-top: 148px;
+    margin-bottom: 100px;
+    
+}
+
+.outline__end {
+    display: flex;
+    align-items: center;
+}
